@@ -7,7 +7,6 @@ import { PieChart, Pie, Cell, Tooltip, ResponsiveContainer } from "recharts";
 
 // Status colors
 const statusColors = { Healthy: "#16a34a", Stressed: "#facc15", Dry: "#dc2626" };
-const statusGlows = { Healthy: "rgba(22,163,74,0.4)", Stressed: "rgba(250,204,21,0.4)", Dry: "rgba(220,38,38,0.4)" };
 
 const formatTimestamp = (ts) => ts?.seconds ? new Date(ts.seconds * 1000).toLocaleString() : "N/A";
 

@@ -2,16 +2,22 @@ import React, { useState } from "react";
 import UserReportForm from "../components/UserReportForm";
 import UserReportMap from "../components/UserReportMap";
 
-const Dashboard = ({ darkMode }) => {
+const Dashboard = () => {
   const [reports, setReports] = useState([]);
 
+
   return (
-    <div className="p-6">
-      <UserReportForm darkMode={darkMode} setReports={setReports} />
-      <div className="mt-8">
-        <UserReportMap reports={reports} darkMode={darkMode} />
+<div className="p-6">
+        {/* Form */}
+        <div className="mt-16">
+          <UserReportForm setReports={setReports} />
+        </div>
+
+        {/* Map */}
+        <div className="mt-8">
+          <UserReportMap reports={reports} />
+        </div>
       </div>
-    </div>
   );
 };
 

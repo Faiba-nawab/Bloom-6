@@ -10,7 +10,7 @@
 .font-poppins { font-family: 'Poppins', sans-serif; }
 
 /* ------------------- */
-/* THEME VARIABLES */
+/* THEME VARIABLES (Light Only) */
 /* ------------------- */
 :root {
   --bg-color: linear-gradient(135deg, #1c53b3, #000000);
@@ -20,16 +20,6 @@
   --dropdown-color: #000000;
   --button-bg: rgba(255, 255, 255, 0.15);
   --button-color: #000000;
-}
-
-.dark {
-  --bg-color: linear-gradient(135deg, #0f172a, #1e293b);
-  --card-bg: rgba(31, 41, 55, 0.6);
-  --text-color: #f0f0f0;
-  --input-text-color: #f0f0f0;
-  --dropdown-color: #38bdf8;
-  --button-bg: rgba(55,65,81,0.6);
-  --button-color: #facc15;
 }
 
 /* ------------------- */
@@ -103,7 +93,7 @@ body {
   background: linear-gradient(90deg, #00f0ff, #0077ff);
   -webkit-background-clip: text;
   background-clip: text;
-  -webkit-text-fill-color: transparent;
+  -webkit-text-fill-color: #badfe1;
   margin-bottom: 0.5rem;
   display: block;
   font-size: 1.1rem;
@@ -148,6 +138,7 @@ button:hover {
 
 .submit-btn { margin-top: 10px; margin-left: 10px; margin-bottom:20px; width: 220px; -webkit-text-fill-color:white; }
 .toggle-btn { margin-left: 10px; margin-bottom:20px; width: 150px; -webkit-text-fill-color: white;}
+
 
 @media (max-width:480px){
   .submit-btn { width: 100%; }
